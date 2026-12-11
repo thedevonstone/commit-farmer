@@ -1,7 +1,7 @@
 {
   "lastCommitDate": "2026-12-11",
-  "currentStreakDays": 1,
-  "currentDrySpellDays": 0,
+  "currentStreakDays": 0,
+  "currentDrySpellDays": 1,
   "totalCommits": 619,
   "badgeStats": {
     "pullShark": 77,
